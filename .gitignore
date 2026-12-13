@@ -1,0 +1,10 @@
+/log.txt
+/output.csv
+/code/evaluation/traces/
+__pycache__/
+/.env
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+/sample_benchmark/
+/agent-trace/
