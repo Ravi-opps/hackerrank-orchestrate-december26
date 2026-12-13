@@ -8,3 +8,4 @@ __pycache__/
 /agent-trace.zip
 /sample_benchmark/
 /agent-trace/
+*.mp4
